@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій Органайзер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Органайзер</h1>
+        </header>
+
+        <section class="input-section">
+            <form id="todo-form">
+                <input type="text" id="todo-input" placeholder="Що потрібно зробити?" aria-label="Нова задача" required>
+                <button type="submit" id="add-button">Додати</button>
+            </form>
+        </section>
+
+        <main>
+            <ul id="todo-list">
+                </ul>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
